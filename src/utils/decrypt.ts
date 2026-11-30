@@ -1,4 +1,3 @@
-import { TextDecoder } from 'node:util';
 import { compactDecrypt, flattenedDecrypt, importJWK } from 'jose';
 import { VaspKeys } from './type';
 import { SDKError, ValidationError } from '../errors';
