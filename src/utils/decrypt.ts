@@ -46,7 +46,7 @@ export async function decryptJwePayload(vasp_key: VaspKeys, payloadJwe: string |
 
     try {
       return JSON.parse(new TextDecoder().decode(plaintext));
-    } catch (parseError: unknown) {      
+    } catch {
       throw new SDKError('Failed to parse decrypted payload as JSON.', undefined);
     }
   } catch (error: unknown) {

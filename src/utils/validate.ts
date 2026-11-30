@@ -311,7 +311,10 @@ const formatZodError = (error: z.ZodError): string => {
       if (issue.message.includes('Invalid enum') || issue.message.toLowerCase().includes('enum')) {
         return formatEnumError(fieldName, path, '');
       }
-      if (issue.message.includes('Expected YYYY-MM-DD') || issue.message.toLowerCase().includes('regex')) {
+      if (
+        issue.message.includes('Expected YYYY-MM-DD') ||
+        issue.message.toLowerCase().includes('regex')
+      ) {
         return formatRegexError(fieldName, path);
       }
       return `${fieldName}: ${issue.message}`;

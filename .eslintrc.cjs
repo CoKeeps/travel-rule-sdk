@@ -49,7 +49,7 @@ module.exports = {
     {
       files: ['*.cjs', '*.js', '*.mjs'],
       rules: {
-        '@typescript-eslint/no-var-requires': 'off',
+        '@typescript-eslint/no-require-imports': 'off',
       },
     },
   ],
